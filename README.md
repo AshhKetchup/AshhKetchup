@@ -3,6 +3,7 @@
 
 
 #### 🔨 Check out my recent pull requests
+- [Fix #65: bb8 checkout validation can stall for ~30s](https://github.com/emabee/rust-hdbconnect/pull/67) on [rust-hdbconnect](https://github.com/emabee/rust-hdbconnect)
 - [Feat: add chunking streaming in tts](https://github.com/liquidos-ai/AutoAgents/pull/187) on [AutoAgents](https://github.com/liquidos-ai/AutoAgents)
 - [fix(skills): add pdf-reading skill to prevent Chrome screenshot content](https://github.com/different-ai/openwork/pull/891) on [openwork](https://github.com/different-ai/openwork)
 - [fix: On macOS, GUI applications don't inherit shell profile modifications](https://github.com/different-ai/openwork/pull/563) on [openwork](https://github.com/different-ai/openwork)
